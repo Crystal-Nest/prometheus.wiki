@@ -25,7 +25,10 @@ Each Fire Component is mapped to a specific registry and stores a `ResourceLocat
 
 Registering Fire Components is **essential** for the API to work properly.  
 Fire Components are registered when building a `Fire`.  
-If you don't need a specific Fire Component, you have to explicitly remove it from the `Fire`, otherwise it will be set with a default value.  
+By default, no Fire Component is associated to your Fire. You can call `Fire.Builder#setDefaultComponents()` to set the default values for every Fire Component:
+```java
+FireManager.fireBuilder(CUSTOM_FIRE_TYPE).setDefaultComponents();
+```
 Generally, changing the value from the default is not suggested, unless you are removing them or cannot do otherwise (such as when registering for another mod).
 
 Removing a Fire Component is as easy as:
@@ -35,7 +38,7 @@ FireManager.fireBuilder(CUSTOM_FIRE_TYPE).removeComponent(Fire.Component.SOURCE_
 ```
 You can also remove multiple components with a single function call to `FireBuilder#removeComponents(Component...)`.
 
-Changing the value of a Fire Component from default is as easy as:
+Changing or setting the value of a Fire Component is as easy as:
 ```java
 // Replace SOURCE_BLOCK with the Fire Component you want to change.
 FireManager.fireBuilder(CUSTOM_FIRE_TYPE).setComponent(Fire.Component.SOURCE_BLOCK, new ResourceLocation(MOD_ID, "custom_value"));
@@ -49,7 +52,7 @@ When you register game objects, remember to add the required [assets](https://gi
 
 Beware that now the order in which you register stuff is very important.  
 Each items requires the related block, so you must register the block before the item.  
-The torch blocks require the flame particle, so you must register the particle before the torch blocks.  
+Torch blocks require the flame particle, so you must register the particle before the torch blocks.  
 The fire itself must be registered before each of the other components.  
 That's all, but it's mandatory to respect these rules.
 
