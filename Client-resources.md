@@ -65,12 +65,12 @@ The textures for your custom fire source block should already be there. See the 
 
 There are 3 files to add for each fire sprite, for a total of 6 files:
 
-**_fire_id_**_fire_floor0.png  
-**_fire_id_**_fire_floor1.png  
-**_fire_id_**_fire_side0.png  
-**_fire_id_**_fire_side1.png  
-**_fire_id_**_fire_side_alt0.png  
-**_fire_id_**_fire_side_alt1.png
+**_fire_id_**_fire_floor0.json  
+**_fire_id_**_fire_floor1.json  
+**_fire_id_**_fire_side0.json  
+**_fire_id_**_fire_side1.json  
+**_fire_id_**_fire_side_alt0.json  
+**_fire_id_**_fire_side_alt1.json
 
 Each of these files should have the following content:  
 ```jsonc
