@@ -63,7 +63,7 @@ The textures for your custom fire source block should already be there. See the 
 
 **Location**: `assets/mod_id/models/block/`
 
-There 3 files to add for each fire sprite, for a total of 6 files:
+There are 3 files to add for each fire sprite, for a total of 6 files:
 
 **_fire_id_**_fire_floor0.png  
 **_fire_id_**_fire_floor1.png  
