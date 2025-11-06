@@ -158,19 +158,19 @@ Each of these files should have the following content:
     {
       "apply": [
         {
-          "model": "minecraft:block/soul_fire_side0",
+          "model": "mod_id:block/fire_id_fire_side0",
           "y": 270
         },
         {
-          "model": "minecraft:block/soul_fire_side1",
+          "model": "mod_id:block/fire_id_fire_side1",
           "y": 270
         },
         {
-          "model": "minecraft:block/soul_fire_side_alt0",
+          "model": "mod_id:block/fire_id_fire_side_alt0",
           "y": 270
         },
         {
-          "model": "minecraft:block/soul_fire_side_alt1",
+          "model": "mod_id:block/fire_id_fire_side_alt1",
           "y": 270
         }
       ]
