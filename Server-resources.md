@@ -152,11 +152,17 @@ Under `data/prometheus/tags/enchantment/exclusive_set/` add the file `flame.json
 The only Fire Component to require server sided data is `SOURCE_BLOCK`.  
 As for Vanilla Soul Fire, you need to create a block tag to define on which blocks your fire can burn.
 
-Under `data/mod_id/tags/blocks/` add the file `fire_id_fire_base_blocks.json` with the following content:
+Under `data/mod_id/tags/block/` add the file `fire_id_fire_base_blocks.json` with the following content:
 ```jsonc
 {
   "values": [
     // Add here all the blocks you want.
   ]
 }
+```
+
+To reference it in your code, simply write:
+
+```java
+  public static final TagKey<Block> CUSTOM_FIRE_BASE_BLOCKS = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(MOD_ID, "fire_id_fire_base_blocks"));
 ```
