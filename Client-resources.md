@@ -12,7 +12,7 @@ It's required to follow this format when naming your fire sprites:
 **_fire_id_**_fire_1.png.mcmeta
 
 (you should put your own custom Fire Id in the place of `fire_id`)  
-The following are the sprites used for soul fire, which set the example you should follow: [soul_fire_sprites.zip](https://github.com/Crystal-Nest/prometheus/files/9477833/soul_fire_sprites.zip)
+The following are the sprites used for soul fire, which set the example you should follow: [soul_fire_sprites.zip](https://github.com/user-attachments/files/23387290/soul_fire_sprites.zip)
 
 Once you have your own sprites, you need to put them under `assets/mod_id/textures/block/` (`mod_id` should be your own Mod Id).
 
