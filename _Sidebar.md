@@ -36,4 +36,3 @@
 * [Retrieving Fire Properties](https://github.com/Crystal-Nest/prometheus/wiki/Using-the-API#retrieving-fire-properties)
 * [Retrieving Fire Components](https://github.com/Crystal-Nest/prometheus/wiki/Using-the-API#retrieving-fire-components)
 * [Retrieving Damage Sources](https://github.com/Crystal-Nest/prometheus/wiki/Using-the-API#retrieving-damage-sources)
-* [Handling NBTs](https://github.com/Crystal-Nest/prometheus/wiki/Using-the-API#handling-nbts)
