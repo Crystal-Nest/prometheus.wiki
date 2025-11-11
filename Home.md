@@ -4,7 +4,7 @@ Welcome to ***Prometheus*** wiki!
 It offers a complete, user-friendly API that allows other modders to develop custom fires and related features.  
 Built on our custom [MultiLoader environment](https://crystalnest.it/#/generator)!
 
-This Wiki is current as of version **1.0.0**.  
+This Wiki is current as of version **1.1.0**.  
 A working knowledge of Java and various mod loaders is **required**.  
 The API is thoroughly documented with extensive Javadoc throughout the code.
 
