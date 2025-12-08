@@ -84,7 +84,7 @@ Each of these files should have the following content:
 
 ### Required blockstates
 
-**Location**: `assets/mod_id/blockstates/`
+**Location**: `assets/mod_id/blockstates/fire_id_fire.json`
 
 ```json
 {
@@ -211,7 +211,7 @@ A single model is required: **_fire_id_**_campfire.json
 
 ### Required blockstates
 
-**Location**: `assets/mod_id/blockstates/`
+**Location**: `assets/mod_id/blockstates/fire_id_campfire.json`
 
 ```json
 {
