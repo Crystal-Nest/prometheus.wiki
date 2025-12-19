@@ -49,10 +49,16 @@ A single DDF is represented by a JSON object, structured as follows:
   "damage": 1.0,
   // Boolean, defaults to false
   "invertHealAndHarm": false,
-  // String, must be a valid ResourceLocation, defaults to "mod_id:fire_id_fire". Use "remove" to prevent association to any source block
+  // String or array, must be a valid ResourceLocation or a list of them, defaults to "mod_id:fire_id_fire". Use "remove" to prevent association to any source block
   "source": "remove",
-  // String, must be a valid ResourceLocation, defaults to "mod_id:fire_id_campfire". Use "remove" to prevent association to any campfire block
-  "campfire": "remove"
+  // String or array, must be a valid ResourceLocation or a list of them, defaults to "mod_id:fire_id_campfire". Use "remove" to prevent association to any campfire block
+  "campfire": "remove",
+  // String or array, must be a valid ResourceLocation or a list of them, defaults to "mod_id:fire_id_lantern". Use "remove" to prevent association to any lantern block
+  "lantern": "remove",
+  // String or array, must be a valid ResourceLocation or a list of them, defaults to "mod_id:fire_id_torch". Use "remove" to prevent association to any torch block
+  "torch": "remove",
+  // String or array, must be a valid ResourceLocation or a list of them, defaults to "mod_id:fire_id_wall_torch". Use "remove" to prevent association to any wall torch block
+  "wallTorch": "remove"
 }
 ```
 
