@@ -149,9 +149,10 @@ Under `data/prometheus/tags/enchantment/exclusive_set/` add the file `flame.json
 
 ## Fire Components data
 
-The only Fire Component to require server sided data is `SOURCE_BLOCK`.  
-As for Vanilla Soul Fire, you need to create a block tag to define on which blocks your fire can burn.
+Depending on the Fire Component, there is different required data. This is not specific for Prometheus, rather it's the same kind of data you need when registering blocks and items.  
+It's highly recommended to check out official documentation, like [NeoForge one](https://docs.neoforged.net/docs/resources/). Furthermore, unless your Fire Components are highly customized, you can safely copy Vanilla data.
 
+Pay attention to also define the block tag for the blocks on which your fire can burn.  
 Under `data/mod_id/tags/block/` add the file `fire_id_fire_base_blocks.json` with the following content:
 ```jsonc
 {
