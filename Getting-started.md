@@ -28,7 +28,7 @@ repositories {
 
 In your `gradle.properties` add this line:
 ```groovy
-prometheus_version = 1.0.0
+prometheus_version = 1.2.5
 ```
 Make sure to point to the latest version for the specific Minecraft version.
 
