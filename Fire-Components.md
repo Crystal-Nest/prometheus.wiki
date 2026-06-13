@@ -70,7 +70,7 @@ public static final TagKey<Block> CUSTOM_FIRE_BASE_BLOCKS = TagKey.create(Regist
  * Register your fire source block, the actual fire block in-game.
  * Choose a block tag, which can also be custom, that will serve as your fire base block: when a block of that kind is set on fire, your fire will be used instead of the normal one.
  */
-public static final CobwebEntry<CustomFireBlock> CUSTOM_FIRE_SOURCE = FireManager.registerFireSource(CUSTOM_FIRE_TYPE, CUSTOM_FIRE_BASE_BLOCKS, MapColor.COLOR_PURPLE, CustomFireBlock::new);
+public static final CobwebEntry<CustomFireBlock> CUSTOM_FIRE_SOURCE = FireRegistrar.registerFireSource(CUSTOM_FIRE_TYPE, CUSTOM_FIRE_BASE_BLOCKS, MapColor.COLOR_PURPLE, CustomFireBlock::new);
 ```
 
 `CustomFireBlock` is a class provided by Prometheus API to easily create fire blocks that integrate with the API.  
@@ -86,7 +86,7 @@ If you want to customize it  further, you should subclass it.
  * Register your campfire block.
  * The boolean determines whether it should spawn ember particles.
  */
-public static final CobwebEntry<CustomCampfireBlock> CUSTOM_CAMPFIRE = FireManager.registerCampfire(fireType, spawnParticles, CustomCampfireBlock::new);
+public static final CobwebEntry<CustomCampfireBlock> CUSTOM_CAMPFIRE = FireRegistrar.registerCampfire(fireType, spawnParticles, CustomCampfireBlock::new);
 ```
 
 `CustomCampfireBlock` is a class provided by Prometheus API to easily create campfire blocks that integrate with the API.  
@@ -181,7 +181,7 @@ protected RecipeType<? extends Recipe<SingleRecipeInput>> recipeType() {
  * Register your campfire item.
  * If you want to register a subclass of BlockItem you can use the other registerCampfireItem overload.
  */
-public static final CobwebEntry<BlockItem> CUSTOM_CAMPFIRE_ITEM = FireManager.registerCampfireItem(CUSTOM_FIRE_TYPE);
+public static final CobwebEntry<BlockItem> CUSTOM_CAMPFIRE_ITEM = FireRegistrar.registerCampfireItem(CUSTOM_FIRE_TYPE);
 ```
 </details>
 
@@ -193,7 +193,7 @@ public static final CobwebEntry<BlockItem> CUSTOM_CAMPFIRE_ITEM = FireManager.re
  * Register your lantern block.
  * If you want to register a subclass of CustomLanternBlock, you can use the other registerLantern overload.
  */
-public static final CobwebEntry<CustomLanternBlock> CUSTOM_LANTERN = FireManager.registerLantern(CUSTOM_FIRE_TYPE);
+public static final CobwebEntry<CustomLanternBlock> CUSTOM_LANTERN = FireRegistrar.registerLantern(CUSTOM_FIRE_TYPE);
 ```
 
 `CustomLanternBlock` is a class provided by Prometheus API to easily create lantern blocks that integrate with the API.  
@@ -208,7 +208,7 @@ If you want to customize it further, you should subclass it.
  * Register your lantern item.
  * If you want to register a subclass of BlockItem you can use the other registerLanternItem overloads.
  */
-public static final CobwebEntry<BlockItem> CUSTOM_LANTERN_ITEM = FireManager.registerLanternItem(CUSTOM_FIRE_TYPE);
+public static final CobwebEntry<BlockItem> CUSTOM_LANTERN_ITEM = FireRegistrar.registerLanternItem(CUSTOM_FIRE_TYPE);
 ```
 </details>
 
@@ -220,7 +220,7 @@ public static final CobwebEntry<BlockItem> CUSTOM_LANTERN_ITEM = FireManager.reg
  * Register both your torch and wall torch blocks.
  * If you want to register subclasses of CustomTorchBlock and CustomWallTorchBlock you can use the other registerTorch overloads.
  */
-public static final Pair<CobwebEntry<CustomTorchBlock>, CobwebEntry<CustomWallTorchBlock>> CUSTOM_TORCH = FireManager.registerTorch(CUSTOM_FIRE_TYPE);
+public static final Pair<CobwebEntry<CustomTorchBlock>, CobwebEntry<CustomWallTorchBlock>> CUSTOM_TORCH = FireRegistrar.registerTorch(CUSTOM_FIRE_TYPE);
 ```
 
 `CustomTorchBlock` and `CustomWallTorchBlock` are classes provided by Prometheus API to easily create torch blocks that integrate with the API.  
@@ -235,7 +235,7 @@ If you want to customize them further, you should subclass them.
  * Register your torch item.
  * If you want to register a subclass of BlockItem you can use the other registerTorchItem overloads.
  */
-public static final CobwebEntry<StandingAndWallBlockItem> CUSTOM_TORCH_ITEM = FireManager.registerTorchItem(CUSTOM_FIRE_TYPE);
+public static final CobwebEntry<StandingAndWallBlockItem> CUSTOM_TORCH_ITEM = FireRegistrar.registerTorchItem(CUSTOM_FIRE_TYPE);
 ```
 </details>
 
@@ -247,6 +247,6 @@ public static final CobwebEntry<StandingAndWallBlockItem> CUSTOM_TORCH_ITEM = Fi
  * Register your flame particle.
  * If you want to register a subclass of SimpleParticleType, you can use the other registerParticle overload.
  */
-public static final CobwebEntry<SimpleParticleType> CUSTOM_FIRE_FLAME = FireManager.registerParticle(CUSTOM_FIRE_TYPE);
+public static final CobwebEntry<SimpleParticleType> CUSTOM_FIRE_FLAME = FireRegistrar.registerParticle(CUSTOM_FIRE_TYPE);
 ```
 </details>
