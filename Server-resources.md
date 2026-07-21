@@ -32,7 +32,7 @@ You can safely copy-paste them, just make sure to change the `"fire_type"` prope
             "base": 4.0,
             "per_level_above_first": 4.0
           },
-          "fire_type": "soul" // Change this to match your Fire Id.
+          "fire_type": "minecraft:soul" // Change this to match your Mod Id and Fire Id.
         },
         "enchanted": "attacker",
         "requirements": {
@@ -91,7 +91,7 @@ To do so, simply add a file called `smelts_loot.json` under `data/minecraft/tags
         "effect": {
           "type": "prometheus:ignite",
           "duration": 100.0,
-          "fire_type": "soul" // Change this to match your Fire Id.
+          "fire_type": "minecraft:soul" // Change this to match your Mod Id and Fire Id.
         }
       }
     ]
@@ -119,7 +119,7 @@ To do so, simply add a file called `smelts_loot.json` under `data/minecraft/tags
 
 Minecraft provides an enchantment effect, called `minecraft:ignite`, to set entities on fire with an enchantment.  
 Prometheus provides a very similar enchantment effect, called `prometheus:ignite`, to do the same, but with a Fire Type.  
-The format is the exact same as the Vanilla ignite effect, but requires a new property, `"fire_type"`, that needs to be set to a Fire Id.
+The format is the exact same as the Vanilla ignite effect, but requires a new property, `"fire_type"`, that needs to be set to a Fire Type (Mod Id + Fire Id).
 
 ### Exclusive sets
 
